@@ -1,0 +1,78 @@
+{
+  "targets": {
+    "indexed": {
+      "orientation": true
+    },
+    "ordered": {
+      "orientation": false
+    }
+  },
+  "ambiguousIslands": [
+    [
+      "rim",
+      "tip"
+    ]
+  ],
+  "cycles": {
+    "bad": [
+      [
+        "p",
+        "q",
+        1
+      ],
+      [
+        "q",
+        "r",
+        1
+      ],
+      [
+        "r",
+        "p",
+        1
+      ]
+    ]
+  },
+  "events": [
+    {
+      "device": "indexed",
+      "kind": "seam-read",
+      "fit": 1,
+      "faces": [
+        "root",
+        "rim"
+      ],
+      "directions": [
+        1,
+        -1
+      ]
+    },
+    {
+      "device": "ordered",
+      "kind": "loaded",
+      "fit": 2,
+      "patch": "rim"
+    },
+    {
+      "device": "ordered",
+      "kind": "mark-read",
+      "fit": 2,
+      "patch": "rim",
+      "endpoints": [
+        "c",
+        "b"
+      ],
+      "position": "2/3"
+    },
+    {
+      "device": "ordered",
+      "kind": "mark-read",
+      "fit": 1,
+      "patch": "rim",
+      "endpoints": [
+        "b",
+        "c"
+      ],
+      "position": "1/3"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+patch root (a,b,c) outside;
+patch rim (b,c,d);
+patch tip (c,d,e);
+seam root.bc rim.bc opposite;
+seam rim.cd tip.cd opposite;
+mark crack on rim.bc from b near 1/3;
